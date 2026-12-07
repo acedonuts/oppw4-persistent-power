@@ -1,0 +1,247 @@
+# Persistent Power preset: FFB mechanics only.
+# Copy this file over settings.toml in the mod folder, then relaunch the game.
+# Switches take true/false, on/off or 1/0.
+
+# Bartolomeo: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+bartolomeo = on
+
+# Bege: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+bege = on
+
+# Big Mom: include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+big_mom = off
+
+# Big Mom: soul count tier held (1 = 1 soul, 2 = 20, 3 = 40, 4 = 80)
+# 1 to 4, default 4
+big_mom_level = 4
+
+# Big Mom: level can rise above the set level in play (below the max)
+# true or false (also on/off, 1/0), default true
+big_mom_level_increase = on
+
+# Buggy: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+buggy = on
+
+# Carrot: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+carrot = on
+
+# Crocodile: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+crocodile = on
+
+# Eneru: include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+eneru = off
+
+# Eneru: lightning charge level held (1 or 2)
+# 1 to 2, default 2
+eneru_level = 2
+
+# Eneru: level can rise above the set level in play (below the max)
+# true or false (also on/off, 1/0), default true
+eneru_level_increase = on
+
+# Garp: include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+garp = off
+
+# Hancock: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+hancock = on
+
+# Hawkins: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+hawkins = on
+
+# Ivankov: include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+ivankov = off
+
+# Ivankov: level held (1, 2 or 3; the big face matches the level)
+# 1 to 3, default 3
+ivankov_level = 3
+
+# Ivankov: level can rise above the set level in play (below the max)
+# true or false (also on/off, 1/0), default true
+ivankov_level_increase = on
+
+# Jinbe: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+jinbe = on
+
+# Katakuri: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+katakuri = on
+
+# Killer: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+killer = on
+
+# Kin'emon: include (FFB and character mechanics always on)
+# true or false (also on/off, 1/0), default true
+kinemon = on
+
+# Kin'emon: FFB mechanics always on
+# true or false (also on/off, 1/0), default true
+kinemon_ffb = on
+
+# Kin'emon: character mechanics always on
+# true or false (also on/off, 1/0), default true
+kinemon_empowered = off
+
+# King: include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+king = off
+
+# Koby (Film: Red): include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+koby_film_red = off
+
+# Koby (Film: Red): morale tier held (1 = morale 1 or more, 2 = full morale)
+# 1 to 2, default 2
+koby_film_red_level = 2
+
+# Koby (Film: Red): level can rise above the set level in play (below the max)
+# true or false (also on/off, 1/0), default true
+koby_film_red_level_increase = on
+
+# Kuzan (Aokiji): include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+kuzan = on
+
+# Law: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+law = on
+
+# Lucci (CP0): include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+lucci_cp0 = on
+
+# Mihawk: include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+mihawk = off
+
+# Mihawk: charge level every charge attack plays (1 or 2)
+# 1 to 2, default 2
+mihawk_level = 2
+
+# Mihawk: level can rise above the set level in play (below the max)
+# true or false (also on/off, 1/0), default true
+mihawk_level_increase = on
+
+# Nami (New World): include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+nami = on
+
+# Oden: include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+oden = off
+
+# Okiku: include (FFB and character mechanics always on)
+# true or false (also on/off, 1/0), default true
+okiku = on
+
+# Okiku: FFB mechanics always on
+# true or false (also on/off, 1/0), default true
+okiku_ffb = on
+
+# Okiku: character mechanics always on
+# true or false (also on/off, 1/0), default true
+okiku_empowered = off
+
+# Rayleigh: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+rayleigh = on
+
+# Reiju: include (FFB and character mechanics always on)
+# true or false (also on/off, 1/0), default true
+reiju = on
+
+# Reiju: FFB mechanics always on
+# true or false (also on/off, 1/0), default true
+reiju_ffb = on
+
+# Reiju: character mechanics always on
+# true or false (also on/off, 1/0), default true
+reiju_empowered = off
+
+# Reiju: poison meter level held (1 = level 1, >= 10; 2 = level 2, >= 20)
+# 1 to 2, default 2
+reiju_level = 2
+
+# Reiju: level can rise above the set level in play (below the max)
+# true or false (also on/off, 1/0), default true
+reiju_level_increase = on
+
+# Roger: include (FFB and character mechanics always on)
+# true or false (also on/off, 1/0), default true
+roger = on
+
+# Roger: FFB mechanics always on
+# true or false (also on/off, 1/0), default true
+roger_ffb = on
+
+# Roger: character mechanics always on
+# true or false (also on/off, 1/0), default true
+roger_empowered = off
+
+# Shanks: include (FFB and character mechanics always on)
+# true or false (also on/off, 1/0), default true
+shanks = on
+
+# Shanks: FFB mechanics always on
+# true or false (also on/off, 1/0), default true
+shanks_ffb = on
+
+# Shanks: character mechanics always on
+# true or false (also on/off, 1/0), default true
+shanks_empowered = off
+
+# Shanks (Film: Red): include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+shanks_film_red = off
+
+# Shanks (Film: Red): haki level held (1 or 2; 1 also adds haki N1)
+# 1 to 2, default 2
+shanks_film_red_level = 2
+
+# Shanks (Film: Red): level can rise above the set level in play (below the max)
+# true or false (also on/off, 1/0), default true
+shanks_film_red_level_increase = on
+
+# Smoothie: include (character mechanics always on)
+# true or false (also on/off, 1/0), default true
+smoothie = off
+
+# Teach: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+teach = on
+
+# Usopp (New World): include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+usopp = on
+
+# Usopp (pre-timeskip): include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+usopp_pre_timeskip = on
+
+# X. Drake: include (FFB mechanics always on)
+# true or false (also on/off, 1/0), default true
+drake = on
+
+# Z: include (FFB and character mechanics always on)
+# true or false (also on/off, 1/0), default true
+z = on
+
+# Z: FFB mechanics always on
+# true or false (also on/off, 1/0), default true
+z_ffb = on
+
+# Z: character mechanics always on
+# true or false (also on/off, 1/0), default true
+z_empowered = off

@@ -1,0 +1,10 @@
+[mod]
+id = "persistent_power"
+name = "Persistent Power"
+creator = "acedonuts"
+
+[uses]
+plugins = ["oppw4_modkit"]
+
+[entry]
+lua = "mod.lua"
